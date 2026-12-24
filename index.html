@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deja Bru | Home</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Poppins:wght@400;600&display=swap">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="home">
+    <aside class="drawer" id="drawer">
+        <a class="drawer-close" href="#close" aria-label="Close menu">&times;</a>
+        <p class="logo">Deja Bru</p>
+        <a href="profile.html">&#128100; My profile</a>
+        <a href="menu.html#cart">&#128722; My cart</a>
+        <a href="index.html">&#127968; Home</a>
+        <a href="menu.html">&#9749; Menu</a>
+        <a href="index.html#gallery">&#128247; Gallery</a>
+        <a href="index.html#about">&#128214; About us</a>
+        <a href="index.html#find">&#128205; Find us</a>
+    </aside>
+    <nav class="navbar">
+        <div class="brand"><a class="burger" href="#drawer" aria-label="Open menu"><span></span><span></span><span></span></a><a href="index.html" class="logo">Deja Bru</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="index.html#gallery">Gallery</a></li>
+        </ul>
+    </nav>
+    <section class="screen" style="background-image:url('hero.jpg')">
+        <div>
+            <h1>Welcome to Deja Bru</h1>
+            <p>Coffee, shakes and good food in New Delhi.</p>
+            <a class="btn" href="menu.html">View menu</a> <a class="btn ghost" href="#gallery">See the cafe</a>
+        </div>
+    </section>
+    <section class="about" id="about">
+        <img src="mural.jpg" alt="The painted wall outside Deja Bru">
+        <div>
+            <h2>It already feels like your place</h2>
+            <p>Some cafes feel familiar the first time you walk in. That is Deja Bru: a little d&eacute;j&agrave; vu, served with coffee. Since 2020, we have been a corner of New Delhi where a quick cup turns into a long evening.</p>
+            <p>Sit out beside our painted wall or settle in next to the coffee wall. Start with a cappuccino or a Nutella Ferrero Rocher shake, share a plate of chilli potato, and finish with something sweet.</p>
+            <p><strong>Come once for the coffee. Come back for the feeling.</strong></p>
+            <a class="btn" href="menu.html">Explore the menu</a>
+        </div>
+    </section>
+    <section class="block">
+        <h2>Pick your favourite</h2>
+        <div class="tiles">
+            <a class="tile" href="menu.html#hot"><img src="m-hot.jpg" alt=""><span>Hot coffee</span></a>
+            <a class="tile" href="menu.html#shakes"><img src="m-shakes.jpg" alt=""><span>Shakes</span></a>
+            <a class="tile" href="menu.html#coolers"><img src="m-coolers.jpg" alt=""><span>Coolers</span></a>
+            <a class="tile" href="menu.html#desserts"><img src="m-desserts.jpg" alt=""><span>Desserts</span></a>
+        </div>
+    </section>
+    <section class="screen" style="background-image:url('counter.jpg')">
+        <div>
+            <h2>Freshly brewed</h2>
+            <p>Lattes, cappuccino and cold frappes from our counter.</p>
+            <a class="btn" href="menu.html#hot">Order a coffee</a>
+        </div>
+    </section>
+    <section class="screen" style="background-image:url('food.jpg')">
+        <div>
+            <h2>Hungry?</h2>
+            <p>Snacks, frankie rolls and oriental dishes.</p>
+            <a class="btn" href="menu.html#fried">See the food</a>
+        </div>
+    </section>
+    <section class="screen" style="background-image:url('front.jpg')">
+        <div>
+            <h2>Evenings at Deja Bru</h2>
+            <p>Fairy lights, neon signs and long conversations.</p>
+            <a class="btn" href="#gallery">Open gallery</a>
+        </div>
+    </section>
+    <section class="block" id="gallery">
+        <h2>Inside Deja Bru</h2>
+        <p>Tap a photo to see it full screen.</p>
+        <div class="gallery">
+            <a href="#p-front"><img src="front.jpg" alt="The Deja Bru signboard lit up at night"></a>
+            <a href="#p-logo"><img src="logo.jpg" alt="The Deja Bru logo on a green wall"></a>
+            <a href="#p-counter"><img src="counter.jpg" alt="The coffee counter"></a>
+            <a href="#p-food"><img src="food.jpg" alt="Pasta, fries, a sandwich and cold coffee"></a>
+            <a href="#p-mural"><img src="mural.jpg" alt="The painted wall outside the cafe"></a>
+            <a href="#p-card"><img src="card.jpg" alt="The Deja Bru menu card"></a>
+            <a href="#p-coffee-wall"><img src="coffee-wall.jpg" alt="The coffee wall inside the cafe"></a>
+            <a href="#p-evening"><img src="evening.jpg" alt="The mural and seating in the evening"></a>
+            <a href="#p-machine"><img src="machine.jpg" alt="The coffee machine and cups at the counter"></a>
+            <a href="#p-cup"><img src="cup.jpg" alt="A hot drink in a pink mug"></a>
+        </div>
+    </section>
+    <a class="lightbox" id="p-front" href="#gallery" aria-label="Close photo"><img src="front.jpg" alt="The Deja Bru signboard lit up at night"><span>Close &times;</span></a>
+    <a class="lightbox" id="p-logo" href="#gallery" aria-label="Close photo"><img src="logo.jpg" alt="The Deja Bru logo on a green wall"><span>Close &times;</span></a>
+    <a class="lightbox" id="p-counter" href="#gallery" aria-label="Close photo"><img src="counter.jpg" alt="The coffee counter"><span>Close &times;</span></a>
+    <a class="lightbox" id="p-food" href="#gallery" aria-label="Close photo"><img src="food.jpg" alt="Pasta, fries, a sandwich and cold coffee"><span>Close &times;</span></a>
+    <a class="lightbox" id="p-mural" href="#gallery" aria-label="Close photo"><img src="mural.jpg" alt="The painted wall outside the cafe"><span>Close &times;</span></a>
+    <a class="lightbox" id="p-card" href="#gallery" aria-label="Close photo"><img src="card.jpg" alt="The Deja Bru menu card"><span>Close &times;</span></a>
+    <a class="lightbox" id="p-coffee-wall" href="#gallery" aria-label="Close photo"><img src="coffee-wall.jpg" alt="The coffee wall inside the cafe"><span>Close &times;</span></a>
+    <a class="lightbox" id="p-evening" href="#gallery" aria-label="Close photo"><img src="evening.jpg" alt="The mural and seating in the evening"><span>Close &times;</span></a>
+    <a class="lightbox" id="p-machine" href="#gallery" aria-label="Close photo"><img src="machine.jpg" alt="The coffee machine and cups at the counter"><span>Close &times;</span></a>
+    <a class="lightbox" id="p-cup" href="#gallery" aria-label="Close photo"><img src="cup.jpg" alt="A hot drink in a pink mug"><span>Close &times;</span></a>
+
+    <section class="block" id="find">
+        <h2>Find us</h2>
+        <p>Deja Bru Cafe, New Delhi</p>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Deja+Bru+Cafe+New+Delhi" target="_blank" rel="noopener">Open in Google Maps</a>
+    </section>
+    <footer>Deja Bru Cafe, New Delhi. Est. 2020.</footer>
+</body>
+</html>

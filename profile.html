@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deja Bru | My profile</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Poppins:wght@400;600&display=swap">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <aside class="drawer" id="drawer">
+        <a class="drawer-close" href="#close" aria-label="Close menu">&times;</a>
+        <p class="logo">Deja Bru</p>
+        <a href="profile.html">&#128100; My profile</a>
+        <a href="menu.html#cart">&#128722; My cart</a>
+        <a href="index.html">&#127968; Home</a>
+        <a href="menu.html">&#9749; Menu</a>
+        <a href="index.html#gallery">&#128247; Gallery</a>
+        <a href="index.html#about">&#128214; About us</a>
+        <a href="index.html#find">&#128205; Find us</a>
+    </aside>
+    <nav class="navbar">
+        <div class="brand"><a class="burger" href="#drawer" aria-label="Open menu"><span></span><span></span><span></span></a><a href="index.html" class="logo">Deja Bru</a></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="index.html#gallery">Gallery</a></li>
+        </ul>
+    </nav>
+    <main class="profile">
+        <h1 id="hello">Create your profile</h1>
+        <form id="profileForm">
+            <label>Name <input name="name" required></label>
+            <label>Phone <input name="phone" type="tel"></label>
+            <label>Favourite drink <input name="drink"></label>
+            <button type="submit">Save profile</button>
+            <button type="button" id="forget">Remove profile</button>
+            <p id="saved" role="status"></p>
+        </form>
+        <section>
+            <h2>My cart</h2>
+            <ul id="myCart"></ul>
+            <h3>Total: &#8377;<span id="myTotal">0</span></h3>
+            <a class="btn" href="menu.html#cart">Open cart</a>
+        </section>
+    </main>
+    <footer>Deja Bru Cafe, New Delhi. Est. 2020.</footer>
+    <script src="profile.js"></script>
+</body>
+</html>
